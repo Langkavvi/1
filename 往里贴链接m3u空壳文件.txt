@@ -9,10 +9,10 @@ https://cdn.qd.je/163189.php?id=fct
 
 http://o11.163189.xyz/stream/tvb/fct/
 https://live.catvod.com/iptv.php?id=fctsub
-翡翠台,https://ip:port/TVOD/iptv.php?id=fct
-翡翠台,https://ip:port/TVOD/iptv.php?id=fct2
-翡翠台,https://ip:port/TVOD/iptv.php?id=fct3
-翡翠台,https://ip:port/TVOD/iptv.php?id=fct4
+https://ip:port/TVOD/iptv.php?id=fct
+https://ip:port/TVOD/iptv.php?id=fct2
+https://ip:port/TVOD/iptv.php?id=fct3
+https://ip:port/TVOD/iptv.php?id=fct4
 
 
 
